@@ -1,10 +1,24 @@
 # Support Agent (LangGraph)
 
-A customer-support AI agent for a **fictional** online store (ShopSphere). It decides what the
-customer needs, uses tools (policy search, order lookup, ticket creation, human handoff), and
-refuses to guess or leak data. Built with LangGraph, the Gemini API, SQLite and Streamlit.
+A customer-support web app for a **fictional** online store (ShopSphere). It works out what the
+customer needs, uses tools (policy search, order lookup, ticket creation, human handoff) and
+refuses to guess or leak data.
 
-**Demo:** add your deployed link here | **Tech:** Python, LangGraph, Gemini API, SQLite, Streamlit, Docker
+**Live demo:** https://support-agent-3742.onrender.com
+
+The demo runs in demo mode: a keyword classifier (not an AI model) and template replies.
+The free hosting may take about a minute to load on the first visit.
+
+**Tech:** Python, LangGraph, Gemini API, SQLite, HTML, CSS, JavaScript, Docker
+
+## Screenshots
+Taken in demo mode.
+
+### Chat
+![Chat page showing an answer and the agent steps](docs/chat.png)
+
+### Policies
+![Policies page](docs/policies.png)
 
 ## What it does
 | Customer says | Agent does |
@@ -114,10 +128,7 @@ The 30 cases (`data/eval_cases.json`): 8 FAQ, 8 order status, 4 refund, 3 compla
 They were written by the project author. **Review them before trusting the results.**
 
 ## Results
-<!-- Fill this in ONLY from a real run: python -m evaluation.run_eval -->
-Run the evaluation, then copy the numbers from `results/eval_summary.json` here
-(overall pass rate, intent accuracy, tool selection accuracy, adversarial pass rate, average and
-p95 latency) together with the model name and run date.
+No real Gemini evaluation has been published yet.
 
 ## Limitations
 - Fictional store and data; small hand-written test set; not a benchmark.
